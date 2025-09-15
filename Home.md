@@ -13,7 +13,7 @@ ISAT is built on the PyQt5 framework, adopting a front-end/back-end separation a
 
 # Finally, let's take a look at the workflow of the software
 ISAT's workflow: Users import images, select a task type (e.g., segmentation, detection), and choose automatic annotation (using a pre-trained model) or manual annotation; results can be refined interactively and saved as JSON files.
-![alt](https://github.com/LJQA1/ISAT/blob/main/workflow.png)
+![alt](https://github.com/LJQA1/ISAT/blob/main/workflow .png)
 
 
 
